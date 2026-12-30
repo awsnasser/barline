@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleName</key><string>Barline</string>
+<key>CFBundleDisplayName</key><string>Barline</string>
+<key>CFBundleExecutable</key><string>Barline</string>
+<key>CFBundleIconFile</key><string>Barline</string>
+<key>CFBundleIdentifier</key><string>app.barline.desktop</string>
+<key>CFBundleShortVersionString</key><string>0.3.0</string>
+<key>CFBundleVersion</key><string>6</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>LSMinimumSystemVersion</key><string>14.0</string>
+<key>LSUIElement</key><true/>
+<key>NSHighResolutionCapable</key><true/>
+<key>NSDocumentsFolderUsageDescription</key><string>Copy the read-only Barline controller script to your FL Studio hardware folder when you choose Add.</string>
+<key>NSHumanReadableCopyright</key><string>Barline · Independent of Suno and Image-Line.</string>
+</dict></plist>

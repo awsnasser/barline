@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.cmd -text whitespace=cr-at-eol
+*.png binary
+Dist/suno.cjs -text linguist-generated=true
+Dist/Notices.txt -whitespace
